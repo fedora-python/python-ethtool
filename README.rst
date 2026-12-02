@@ -27,6 +27,8 @@ In order to install ``ethtool`` from source or PyPI install its dependencies fir
 
 **Fedora**: ``sudo dnf install libnl3-devel gcc redhat-rpm-config python3-devel``
 
+**openSUSE**: ``sudo zypper install libnl3-devel gcc rpm-config-SUSE python3-devel python3-setuptools``
+
 **Ubuntu**: ``sudo apt install python3 python3-setuptools libpython3.6-dev libnl-route-3-dev``
 
 And then install ``ethtool``:
